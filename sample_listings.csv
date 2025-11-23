@@ -1,0 +1,5 @@
+listing_id,auto_update_price,auto_update_inventory,auto_relist,target_price,target_quantity
+123456789,true,true,true,29.99,10
+987654321,true,false,true,49.99,5
+555666777,false,true,false,,20
+111222333,true,true,true,15.50,50

@@ -1,0 +1,28 @@
+# eBay API Integration
+ebay-rest==1.1.0
+
+# Web API Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+
+# Scheduling
+apscheduler==3.10.4
+
+# Data Processing
+pandas==2.1.4
+python-multipart==0.0.6
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# HTTP Client
+httpx==0.26.0
+
+# Date/Time
+python-dateutil==2.8.2

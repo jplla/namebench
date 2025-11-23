@@ -1,0 +1,15 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Python
+*.py text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+
+# Documents
+*.md text eol=lf
+*.txt text eol=lf
+
+# CSV files
+*.csv text eol=lf
